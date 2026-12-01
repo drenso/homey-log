@@ -19,17 +19,17 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Drenso/homey-log.git"
+    "url": "git+https://github.com/drenso/homey-log.git"
   },
   "author": "Athom B.V.",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Drenso/homey-log/issues"
+    "url": "https://github.com/drenso/homey-log/issues"
   },
   "engines": {
     "node": ">=18"
   },
-  "homepage": "https://github.com/Drenso/homey-log#readme",
+  "homepage": "https://github.com/drenso/homey-log#readme",
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@sentry/node-core": "10.75.2",
